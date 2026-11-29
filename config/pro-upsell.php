@@ -24,23 +24,23 @@ return [
     'features'   => [
         [
             'en' => ['title' => 'Image swatches', 'desc' => 'Upload an image per attribute term rendered as a thumbnail swatch on the product page.'],
-            'pl' => ['title' => 'Próbki obrazkowe', 'desc' => 'Obraz per termin atrybutu renderowany jako miniatura próbki na karcie produktu.'],
+            'pl' => ['title' => 'Próbki obrazkowe', 'desc' => 'Obraz dla każdego terminu atrybutu, wyświetlany jako miniatura próbki na karcie produktu.'],
         ],
         [
             'en' => ['title' => 'Per-variation gallery (WooCommerce before 11.1)', 'desc' => 'Extra gallery images per variation with a thumbnail strip below the main gallery. From WooCommerce 11.1 its own variation gallery field does this, and galleries already set keep working.'],
-            'pl' => ['title' => 'Galeria per wariant (WooCommerce przed 11.1)', 'desc' => 'Dodatkowe obrazy galerii per wariant z paskiem miniatur pod główną galerią. Od WooCommerce 11.1 robi to własne pole galerii wariantu WooCommerce, a już przypisane obrazy działają dalej.'],
+            'pl' => ['title' => 'Galeria wariantu (WooCommerce przed 11.1)', 'desc' => 'Dodatkowe obrazy galerii dla każdego wariantu z paskiem miniatur pod główną galerią. Od WooCommerce 11.1 robi to własne pole galerii wariantu WooCommerce, a już przypisane obrazy działają dalej.'],
         ],
         [
-            'en' => ['title' => 'Image swatches in the shop loop', 'desc' => 'Swap the colour chip for the term image on shop, category, tag and search listings. The loop swatches themselves are free since Swatch 1.0.8; this adds the image.'],
-            'pl' => ['title' => 'Próbki na listach', 'desc' => 'Próbki na liście sklepu, kategorii, tagów i wyszukiwania z linkiem do produktu z wybraną opcją.'],
+            'en' => ['title' => 'Image swatches in the shop loop', 'desc' => 'Swap the colour chip for the term image on shop, category, tag and search listings. The loop swatches themselves are in the free plugin; this adds the image.'],
+            'pl' => ['title' => 'Próbki obrazkowe na listach', 'desc' => 'Obraz terminu atrybutu zamiast koloru w próbkach na liście sklepu, kategorii, znaczników i wyszukiwania. Same próbki na listach są w darmowej wtyczce.'],
         ],
         [
             'en' => ['title' => 'Rich tooltips', 'desc' => 'Preview the colour chip, label or swatch image on hover and keyboard focus on product and archive pages.'],
-            'pl' => ['title' => 'Bogate tooltipy', 'desc' => 'Podgląd koloru, etykiety lub obrazu po najechaniu i fokusie na karcie produktu i listach sklepu.'],
+            'pl' => ['title' => 'Rozbudowane podpowiedzi', 'desc' => 'Podgląd koloru, etykiety lub obrazu po najechaniu kursorem i przejściu klawiaturą, na karcie produktu i listach sklepu.'],
         ],
         [
             'en' => ['title' => 'Custom sizes and shapes', 'desc' => 'Small/large swatches and circle, square, rounded or pill shapes per global attribute.'],
-            'pl' => ['title' => 'Własne rozmiary i kształty', 'desc' => 'Małe/duże próbki oraz koło, kwadrat, zaokrąglony lub pigułka per atrybut globalny.'],
+            'pl' => ['title' => 'Własne rozmiary i kształty', 'desc' => 'Małe lub duże próbki w kształcie koła, kwadratu, zaokrąglonego prostokąta lub pigułki, osobno dla każdego atrybutu globalnego.'],
         ],
         [
             'en' => ['title' => 'Linked products', 'desc' => 'Sell each colour as a separate product: products in one group show each other as linked colour tiles above the add to cart form.'],
