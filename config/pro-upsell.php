@@ -17,10 +17,6 @@ return [
     'sellable'   => true,
     'price_from' => 19,
     'currency'   => 'EUR',
-    'lead'       => [
-        'en' => 'Image swatches on the product page and in the shop loop, per-variation galleries, rich tooltips and custom sizing. Feature-complete PRO.',
-        'pl' => 'Próbki obrazkowe, galeria per wariant, próbki na listach, tooltipy i rozmiary. Kompletna wersja PRO.',
-    ],
     'features'   => [
         [
             'en' => ['title' => 'Image swatches', 'desc' => 'Upload an image per attribute term rendered as a thumbnail swatch on the product page.'],
