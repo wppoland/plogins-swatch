@@ -1,6 +1,6 @@
 === Swatch - Variation Swatches for WooCommerce ===
 Contributors: motylanogha
-Tags: woocommerce, variation swatches, color swatches, variations, product attributes
+Tags: variation swatches, variation swatches for woocommerce, woocommerce variation swatches, woocommerce color swatches, swatches
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
