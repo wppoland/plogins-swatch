@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Swatch - Variation Swatches for WooCommerce 0.1.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plogins-swatch\n"
-"POT-Creation-Date: 2026-11-26T13:48:03+00:00\n"
+"POT-Creation-Date: 2026-12-04T13:50:58+00:00\n"
 "PO-Revision-Date: 2026-06-15 10:00+0000\n"
 "Last-Translator: motylanogha <szatkowski.mariusz@gmail.com>\n"
 "Language-Team: Polish <pl@li.org>\n"
@@ -349,6 +349,12 @@ msgstr ""
 #: src/Service/FrontendRenderer.php:78
 msgctxt "attribute label separator"
 msgid ": "
+msgstr ""
+
+#. translators: %s: link to the privacy notice
+#: src/Admin/Settings.php:372
+#, php-format
+msgid "What this plugin stores and sends is described at %s."
 msgstr ""
 
 #~ msgid "Wkrótce"
