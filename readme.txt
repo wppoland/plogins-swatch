@@ -128,6 +128,12 @@ Everything is stored in your own database: the swatch type per attribute, the gl
 
 Plogins Swatch is fully translatable and ships the `plogins-swatch.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
+== Privacy ==
+
+Swatch stores its settings and the swatch colour and label of each attribute term in your WordPress database; it holds no visitor data, sets no cookies and sends no data off-site.
+
+Full details: [plogins.com/plogins-swatch/privacy/](https://plogins.com/plogins-swatch/privacy/)
+
 == Changelog ==
 
 = 1.0.32 =
