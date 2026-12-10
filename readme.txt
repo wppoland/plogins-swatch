@@ -4,7 +4,7 @@ Tags: variation swatches, variation swatches for woocommerce, woocommerce variat
 Requires at least: 6.5
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.32
+Stable tag: 1.0.33
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -135,6 +135,9 @@ Swatch stores its settings and the swatch colour and label of each attribute ter
 Full details: [plogins.com/plogins-swatch/privacy/](https://plogins.com/plogins-swatch/privacy/)
 
 == Changelog ==
+
+= 1.0.33 =
+* Privacy notice: readme privacy section and a pointer in the WordPress privacy policy guide.
 
 = 1.0.32 =
 * Removed an unused field from the PRO notice config that still carried old release wording.
