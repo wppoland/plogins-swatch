@@ -38,6 +38,8 @@ The full source lives on GitHub at [github.com/wppoland/plogins-swatch](https://
 
 * [Peek - Product Preview for WooCommerce](https://plogins.com/plogins-peek/) - variable products opened in Peek's quick view show the same swatches as the product page, with no setting.
 
+Reporting a security issue: email security@wppoland.com, and under our [coordinated disclosure policy](https://plogins.com/security/) we acknowledge reports within 72 hours, assess within 5 working days, and aim to patch or withdraw a confirmed critical issue within 7 days. Security updates are provided for 5 years from the release of each major version.
+
 == Swatch Pro ==
 
 Swatch Pro is a separate paid plugin that extends Swatch.
